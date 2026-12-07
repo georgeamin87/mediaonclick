@@ -129,6 +129,12 @@
     min-height: 240px;
   }
 
+  .cs-google_reviews_carousel {
+    @media (max-width: 767px) {
+      padding: 0 36px 16px !important;
+    }
+  }
+
   .slick-track {
     display: flex !important;
     align-items: stretch;
@@ -136,6 +142,7 @@
 
   .slick-slide {
     height: inherit !important;
+    flex-shrink: 0;
 
     > div {
       height: 100%;

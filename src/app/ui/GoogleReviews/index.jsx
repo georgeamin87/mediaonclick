@@ -44,6 +44,26 @@ export default function GoogleReviews({
   const [config, setConfig] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
+  const [viewport, setViewport] = useState({ maxItems: 3, key: 'lg' });
+
+  useEffect(() => {
+    function updateViewport() {
+      const width = window.innerWidth;
+      if (width <= 640) {
+        setViewport({ maxItems: 1, key: 'xs' });
+      } else if (width < 768) {
+        setViewport({ maxItems: 1, key: 'sm' });
+      } else if (width < 992) {
+        setViewport({ maxItems: 2, key: 'md' });
+      } else {
+        setViewport({ maxItems: 3, key: 'lg' });
+      }
+    }
+
+    updateViewport();
+    window.addEventListener('resize', updateViewport);
+    return () => window.removeEventListener('resize', updateViewport);
+  }, []);
 
   useEffect(() => {
     let isMounted = true;
@@ -182,6 +202,7 @@ export default function GoogleReviews({
             </p>
           ) : (
             <ReactGoogleReviews
+              key={viewport.key}
               layout="carousel"
               reviews={reviews}
               isLoading={isLoading}
@@ -191,10 +212,11 @@ export default function GoogleReviews({
               maxCharacters={config?.max_characters || 255}
               carouselAutoplay={config?.carousel_autoplay ?? true}
               carouselSpeed={config?.carousel_speed || 5000}
-              maxItems={3}
+              maxItems={viewport.maxItems}
               showDots={false}
               logoVariant="icon"
               hideEmptyReviews={true}
+              carouselClassName="cs-google_reviews_carousel"
               reviewCardClassName="review"
               reviewCardDarkStyle={{
                 backgroundColor: 'black',
