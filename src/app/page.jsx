@@ -10,7 +10,7 @@ import SectionHeading from '@/app/ui/SectionHeading';
 import PortfolioSlider from '@/app/ui/Slider/PortfolioSlider';
 import PostSlider from '@/app/ui/Slider/PostSlider';
 import TeamSlider from '@/app/ui/Slider/TeamSlider';
-import TestimonialSlider from '@/app/ui/Slider/TestimonialSlider';
+import GoogleReviews from '@/app/ui/GoogleReviews';
 import TimelineSlider from '@/app/ui/Slider/TimelineSlider';
 import PortfolioSlider2 from "@/app/ui/Slider/PortfolioSlider2";
 import VideoModalSlider from '@/app/ui/Slider/VideoModalSlider';
@@ -389,7 +389,7 @@ export default function Home() {
       {/* End Team Section */}
 
       {/* Start Testimonial Section */}
-      <TestimonialSlider />
+      <GoogleReviews featurableId="6c1c61fe-2d0d-4e42-b87b-8512f3bf83d6" />
       {/* End Testimonial Section */}
 
       {/* Start Blog Section */}
