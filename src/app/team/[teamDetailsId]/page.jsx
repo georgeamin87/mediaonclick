@@ -4,7 +4,7 @@ import Div from "@/app/ui/Div"
 import PageHeading from "@/app/ui/PageHeading"
 import Spacing from "@/app/ui/Spacing"
 import SocialWidget from "@/app/ui/Widget/SocialWidget"
-import imgUrl from '../../../../public/images/team/member_1.jpeg'
+import imgUrl from '../../../../public/images/team/member_1.webp'
 import Image from "next/image"
 
 export default function TeamDetails() {
