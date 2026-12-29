@@ -5,7 +5,7 @@ import Div from '../Div';
 import Team from '../Team';
 const teamData = [
   {
-    memberImage: '/images/team/bilal.jpg',
+    memberImage: '/images/team/bilal.webp',
     memberName: 'Bilal Michlawi',
     memberDesignation: 'CEO',
     memberSocial: {
@@ -16,20 +16,9 @@ const teamData = [
     },
   },
   {
-    memberImage: '/images/team/mariko.jpg',
-    memberName: 'Mariko Galban',
-    memberDesignation: 'Client Services/Operations Manager',
-    memberSocial: {
-      linkedin: '/',
-      twitter: '/',
-      youtube: '/',
-      facebook: '/',
-    },
-  },
-  {
-    memberImage: '/images/team/judy.jpg',
+    memberImage: '/images/team/judy_simbulan.webp',
     memberName: 'Judy Anne Simbulan',
-    memberDesignation: 'Executive Assistant',
+    memberDesignation: 'Senior Executive Assistant',
     memberSocial: {
       linkedin: '/',
       twitter: '/',
@@ -38,9 +27,9 @@ const teamData = [
     },
   },
   {
-    memberImage: '/images/team/mhark.jpg',
-    memberName: 'Mhark Angelo M. Lundag',
-    memberDesignation: 'Graphic Designer | Creative Artist',
+    memberImage: '/images/team/sarah_hniady.webp',
+    memberName: 'Sarah Hniady',
+    memberDesignation: 'Media Sales | Account Manager',
     memberSocial: {
       linkedin: '/',
       twitter: '/',
@@ -49,9 +38,9 @@ const teamData = [
     },
   },
   {
-    memberImage: '/images/team/jhelyn.jpg',
-    memberName: 'Jhelyn S. Aguado',
-    memberDesignation: 'Interior Designer | Project Planner',
+    memberImage: '/images/team/maria_guarino.webp',
+    memberName: 'Maria Guarino',
+    memberDesignation: 'Senior Finance Officer',
     memberSocial: {
       linkedin: '/',
       twitter: '/',
@@ -60,9 +49,9 @@ const teamData = [
     },
   },
   {
-    memberImage: '/images/team/amany.jpg',
-    memberName: 'Amany Othman',
-    memberDesignation: 'Media Sales Executive',
+    memberImage: '/images/team/shiela_margret.webp',
+    memberName: 'Shiela Margret',
+    memberDesignation: 'Marketing Creative Specialist',
     memberSocial: {
       linkedin: '/',
       twitter: '/',
@@ -71,20 +60,9 @@ const teamData = [
     },
   },
   {
-    memberImage: '/images/team/archie.jpg',
-    memberName: 'Archie Elminero',
-    memberDesignation: 'Sales and Communication Executive',
-    memberSocial: {
-      linkedin: '/',
-      twitter: '/',
-      youtube: '/',
-      facebook: '/',
-    },
-  },
-  {
-    memberImage: '/images/team/tsion.jpg',
-    memberName: 'Tsion Misganaw',
-    memberDesignation: 'Sales Executive',
+    memberImage: '/images/team/urmila_panpaliya.webp',
+    memberName: 'Urmila Panpaliya',
+    memberDesignation: 'Marketing Executive',
     memberSocial: {
       linkedin: '/',
       twitter: '/',
